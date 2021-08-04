@@ -14,15 +14,15 @@ Hop Dust - Jump Boost II, recipe:
 
 > Alchemical Bowl, rabbit's foot, 3 rabbit hide, 3 sugar, and a piston.
 
-Quick Step Dust - Speed 1, recipe:
+Quick Step Dust - Speed I, recipe:
 
 > Alchemical Bowl, 3 sugar, 3 redstone, 2 sugar cane.
 
-Slow Dig Dust - Mining Fatigue 1, recipe:
+Slow Dig Dust - Mining Fatigue I, recipe:
 
 > Alchemical Bowl, 2 slimeballs, 2 string, 1 iron pickaxe, 1 piston, 2 redstone torches.
 
-Slow Step Dust - Slowness 1, recipe:
+Slow Step Dust - Slowness I, recipe:
 
 > Alchemical Bowl, 4 slimeballs, 4 string
 
@@ -30,11 +30,11 @@ Slow Step Dust - Slowness 1, recipe:
 
 (All items listed here and until the Tier 3 require at least an activated pavement and infusion rod)
 
-Cowardly Fragment - Weakness 1, recipe:
+Cowardly Fragment - Weakness I, recipe:
 
 > Alchemical Fragment Cast, base fragment, 3 poisonous potatos, golden sword, 3 target blocks
 
-Dazed Fragment - Nausea 1, recipe:
+Dazed Fragment - Nausea I, recipe:
 
 > Alchemical Fragment Cast, base fragment, 3 wheat, water bucket, 3 nether wart
 
@@ -53,3 +53,20 @@ Illumination Fragment - Glowing for 11 seconds, recipe:
 Jump Fragment - Jump III, recipe:
 
 > Alchemical Fragment Cast, base fragment, 3 piston, 3 slime blocks, hop dust
+
+Reduced Visibility Fragment - Blindness I, recipe:
+
+> Alchemical Fragment Cast, base fragment, 3 poisonous potato, carrot, 3 ink sacs
+
+Restrictive Fragment - Mining Fatigue II, recipe:
+
+> Alchemical Fragment Cast, base fragment, 3 pistons, slow digging dust, 3 sticky pistons
+
+Shield Fragment - Resistance I, recipe:
+
+> Alchemical Fragment Cast, base fragment, 3 Iron Blocks, shield, 3 armor stands
+
+Snail Step Fragment - Slowness II, recipe:
+
+> Alchemical Fragment Cast, base fragment, 3 soul sand, slow step dust, 3 slime block
+
