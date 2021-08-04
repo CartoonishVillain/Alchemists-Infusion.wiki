@@ -11,3 +11,5 @@ This will basically contain all of the patchouli book in a few pages.
 The first pages are screenshots directly from the book, but the rest will likely be text interpretations of recipes.
 
 Ctrl+F may end up being a great ally on this.
+
+**We strongly recommend you start with alchemical infusion basics**
