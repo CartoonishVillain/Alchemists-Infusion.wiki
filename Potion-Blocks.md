@@ -49,3 +49,7 @@ Hunger Fragment - Hunger I, recipe:
 Illumination Fragment - Glowing for 11 seconds, recipe:
 
 > Alchemical Fragment Cast, base fragment, 3 glowstone blocks, light dust, 3 redstone lamps
+
+Jump Fragment - Jump III, recipe:
+
+> Alchemical Fragment Cast, base fragment, 3 piston, 3 slime blocks, hop dust
