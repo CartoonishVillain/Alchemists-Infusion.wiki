@@ -9,17 +9,20 @@ To begin with tier 2 infusions, you need an activated pavement block.
 The infusion recipe is as follows:
 
 > Over a primed pavement (or higher tier pavement)
+
 > Alchemical bowl, Primed pavement, flint and steel, 4 gold ingots, 4 lapis lazuli, and a diamond must be added.
 
 Tier 2 infusions also require an infusion rod to unlock the full potential of the activated pavement. They are made with the following recipe:
 
-`Over a primed pavement (or higher tier pavement)`
-`Alchemical bowl, blaze rod, 2 gold ingots, 2 lapis ingots, and an ender pearl.`
+> Over a primed pavement (or higher tier pavement)
+
+> Alchemical bowl, blaze rod, 2 gold ingots, 2 lapis ingots, and an ender pearl.
 
 Lastly many tier 2 infusions require the base material of an alchemical fragment cast. This can be obtained through the following recipe:
 
-`Over a primed pavement (or higher tier pavement)`
-`Alchemical bowl, base fragment (see next recipe), 4 clay blocks, and 4 sand.`
+> Over a primed pavement (or higher tier pavement)
+
+> Alchemical bowl, base fragment (see next recipe), 4 clay blocks, and 4 sand.
 
 Base fragments are also regularly used. The following is their crafting recipe.
 
