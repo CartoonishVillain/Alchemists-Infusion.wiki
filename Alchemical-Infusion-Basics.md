@@ -4,6 +4,7 @@
 # Infusions 101
 ![](https://i.imgur.com/1LrUFHw.png)
 ![](https://i.imgur.com/YZwiVIy.png)
+
 # Tier 2 Infusion
 To begin with tier 2 infusions, you need an activated pavement block.
 The infusion recipe is as follows:
@@ -27,3 +28,28 @@ Lastly many tier 2 infusions require the base material of an alchemical fragment
 Base fragments are also regularly used. The following is their crafting recipe.
 
 ![](https://i.imgur.com/0ezBbDw.png)
+
+
+# Tier 3 Infusion
+To begin with tier 3 infusions, you need an attuned pavement block.
+The infusion recipe is as follows:
+
+> Over a activated pavement (or higher tier pavement)
+
+> Alchemical Fragment Cast, Activated pavement, 4 emeralds, 2 eyes of ender, 2 blaze rods, and 2 enchanting tables
+
+Tier 3 infusions also require an attuned infusion rod to unlock the full potential of the activated pavement. They are made with the following recipe:
+
+> Over a attuned pavement (or higher tier pavement)
+
+> Alchemical bowl, 4 diamonds, 12 nether wart, 8 lapis lazuli, and 6 ender pearls.
+
+Lastly many tier 3 infusions require the base material of an alchemical gem cast. This can be obtained through the following recipe:
+
+> Over a attuned pavement (or higher tier pavement)
+
+> Alchemical bowl, 3 base fragments, 4 clay blocks, 4 sand, 1 lapis lazuli, 3 nether wart, and a nether wart block.
+
+Base Gems are also regularly used. The following is their crafting recipe.
+
+![](https://i.imgur.com/XT7hI3O.png)
