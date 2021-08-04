@@ -70,3 +70,79 @@ Snail Step Fragment - Slowness II, recipe:
 
 > Alchemical Fragment Cast, base fragment, 3 soul sand, slow step dust, 3 slime block
 
+# Tier 3
+
+(All items listed here require at least an attuned pavement and an attuned infusion rod)
+
+Blindness Gem - Blindness III, recipe:
+
+> Alchemical Gem Cast, base gem, 6 ink sacs, reduced visibility fragment
+
+Brave Gem - Strength I, recipe:
+
+> Alchemical Gem Cast, base gem, diamond sword, 3 magma blocks, 3 blaze rods
+
+Chicken Gem - Slow Falling I, recipe:
+
+> Alchemical Gem Cast, base gem, diamond boots, 6 piles of feathers
+
+Cloak Gem - Invisibility I, recipe:
+
+> Alchemical Gem Cast, base gem, 3 golden carrots, 4 fermented spider eyes
+
+Fire Proof Gem - Fire resistance I, recipe:
+
+> Alchemical Gem Cast, resistance gem, 4 magma cream, 2 magma blocks
+
+Fish Gem - Water Breathing I, recipe:
+
+> Alchemical Gem Cast, base gem, 4 pufferfish, 2 water buckets
+
+Glowing Gem - Glowing for 15 seconds, recipe:
+
+> Alchemical Gem Cast, base gem, 2 end rods, 4 sea lanterns, illumination fragment
+
+Haste Gem - Haste II, recipe:
+
+> Alchemical Gem Cast, base gem, piston, 4 blocks of redstone, diamond pickaxe, digging dust
+
+Leap Gem - Jump Boost IV, recipe:
+
+> Alchemical Gem Cast, base gem, 6 slime blocks, jump fragment
+
+Poison Gem - Poison I, recipe:
+
+> Alchemical Gem Cast, base gem, fermented spider eye, 4 pufferfish, golden apple (non-enchanted), dazed fragment
+
+Resistance Gem - Resistance II, recipe:
+
+> Alchemical Gem Cast, base gem, 3 obsidian, 3 armor stands, shield fragment
+
+Speed Step Gem - Speed III, recipe:
+
+> Alchemical Gem Cast, base gem, 6 bags of sugar, fast step fragment
+
+Visibility Gem - Night Vision I, recipe:
+
+> Alchemical Gem Cast, base gem, 6 golden carrots, glowing gem
+
+# Specialty stones
+
+(These are special stones made by combining other crafted stones, all tier 3 still)
+
+Dolphin Stone - Dolphin's Grace I, recipe:
+
+> Diamond Block, Speed Step Stone, 2 Blocks of Emerald, Heart of the Sea, 3 Bags of Sugar, Fish stone
+
+Mobility Stone - Speed III, Jump Boost IV, recipe:
+
+> Diamond Block, Speed Step Stone, Block of Emerald, Slime Block, 3 Bags of Sugar, Leap stone
+
+Sloth Stone - Slowness III, Mining Fatigue III, recipe:
+
+> Diamond Block, Snail Step Stone, Block of Emerald, Soul Campfire, sticky piston, restrictive stone
+
+
+
+
+
