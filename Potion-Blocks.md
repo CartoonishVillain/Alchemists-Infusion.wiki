@@ -28,7 +28,7 @@ Slow Step Dust - Slowness I, recipe:
 
 # Tier 2
 
-(All items listed here and until the Tier 3 require at least an activated pavement and infusion rod)
+(All items listed here and until the Tier 3 mark require at least an activated pavement and infusion rod)
 
 Cowardly Fragment - Weakness I, recipe:
 
