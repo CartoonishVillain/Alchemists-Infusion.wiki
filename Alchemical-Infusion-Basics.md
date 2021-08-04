@@ -67,7 +67,3 @@ Lastly tier F infusions require the base material of an alchemical culinary key.
 > Over an activated pavement (or higher tier pavement)
 
 > Alchemical bowl, gold ingot, lapis lazuli, and golden carrot.
-
-Base fragments are also regularly used. The following is their crafting recipe.
-
-![](https://i.imgur.com/0ezBbDw.png)
